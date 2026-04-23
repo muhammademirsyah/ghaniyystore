@@ -4125,4 +4125,25 @@ html {
   .faq-grid {
     grid-template-columns: 1fr;
   }
+  
+  /* Mobile fix for app-price-status wrapping */
+  .app-price-status {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  
+  .app-price {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  
+  .price-value {
+    font-size: 16px;
+    word-break: break-word;
+  }
+  
+  .app-status {
+    align-self: flex-start;
+  }
 }
